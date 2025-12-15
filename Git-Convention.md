@@ -25,3 +25,8 @@
   - docs: 문서 수정
   - test: 테스트 코드 추가/수정
   - chore: 환경설정, 패키지 업데이트 등
+
+# Merge commit Message Convention
+- 형식: merge: 브랜치이름/ -> develop(이슈 번호 앞에 '#' 붙이기)
+- 예시: merge: chore/#1/ruff-precommit-setting -> develop
+<img width="622" height="425" alt="image" src="https://github.com/user-attachments/assets/abb8465e-a911-45ca-9775-6b0384de80b7" />
