@@ -1,4 +1,8 @@
 ```
+# 중요!!
+develop branch로 이동!!!!
+git switch develop
+
 # 0. requirements.txt 설치 (이미 한번 진행했었다면 하지 않아도 괜찮음)
 pip install -r requirements.txt
 
