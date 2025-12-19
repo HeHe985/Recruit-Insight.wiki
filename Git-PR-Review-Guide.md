@@ -16,7 +16,7 @@ git branch -a
 3-1. git switch -c {테스트용 브랜치 이름} {테스트할 브랜치 이름}
 # 예시:  git switch -c pr-100 origin/feature/100-check
 
-3-2. git fetch origin pull/{pr 번호}/head:pr-{pr 번호}
+3-2. git fetch origin pull/{pr 번호}/head:{테스트용 브랜치 이름}
 # 예시: git fetch origin pull/23/head:pr-23
 
 # 4. 요청사항 확인 
