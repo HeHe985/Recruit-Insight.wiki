@@ -1,3 +1,4 @@
+```
 # 0. requirements.txt 설치 (이미 한번 진행했었다면 하지 않아도 괜찮음)
 pip install -r requirements.txt
 
@@ -28,3 +29,4 @@ git branch -d {브랜치 이름}
 merge: {해당 브랜치 이름(이슈번호 앞에 # 붙여야 함)} -> develop
 
 # 예시: merge: feature/#99-example -> develop
+```
