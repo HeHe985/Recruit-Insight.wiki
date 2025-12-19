@@ -12,8 +12,10 @@ git fetch origin
 git branch -a
 
 # 3. 테스트용 브랜치 생성 및 이동(둘중에 하나 선택해서 진행)
+
 3-1. git switch -c {테스트용 브랜치 이름} {테스트할 브랜치 이름}
 # 예시:  git switch -c pr-100 origin/feature/100-check
+
 3-2. git fetch origin pull/{pr 번호}/head:pr-{pr 번호}
 # 예시: git fetch origin pull/23/head:pr-23
 
@@ -22,6 +24,7 @@ git branch -a
 # 5. 확인 후 테스트용 브랜치 삭제
 git switch develop
 git branch -d {브랜치 이름}
+
 ※ 강제 삭제 방법: git branch -D {브랜치 이름}
 # 예시: git branch -D pr-23
 
