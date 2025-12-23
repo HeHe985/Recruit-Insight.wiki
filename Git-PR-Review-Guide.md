@@ -22,6 +22,8 @@ git branch -a
 
 3-2. git fetch origin pull/{pr 번호}/head:{테스트용 브랜치 이름}
 # 예시: git fetch origin pull/23/head:pr-23
+-> 해당 브랜치로 이동
+# 예시: git switch pr-23
 
 # 4. 요청사항 확인 
 
